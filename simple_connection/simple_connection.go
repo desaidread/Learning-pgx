@@ -1,0 +1,14 @@
+package simple_connection
+
+import (
+	"context"
+
+	"github.com/jackc/pgx/v5"
+)
+
+func CheckConnection(ctx context.Context) (*pgx.Conn, error) {
+
+	conn, err := pgx.Connect(ctx, "postgres://postgres:Zxcwasd123@localhost:5432/postgres")
+
+	return conn, err
+}
